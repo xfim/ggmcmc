@@ -37,7 +37,7 @@ ggs_ppsd <- function(D, outcome, family=NA, bins=30) {
                           xmax = `Posterior predictive standard deviation` + width,
                           ymin = 0, ymax = count)) +
     geom_rect() +
-    xlab("Posterior predictive mean") + ylab("count") +
+    xlab("Posterior predictive standard deviation") + ylab("count") +
     geom_vline(xintercept=sd)
   return(f)
 }
